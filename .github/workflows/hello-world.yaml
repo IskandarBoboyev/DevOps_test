@@ -1,24 +1,15 @@
-name : CI Pipline
-# trigger  the workflow on every push to the main branch , or manual
+name: Hello World Workflow
+
+# Trigger the workflow on every push to the main branch, or manually
 on:
   push:
     branches: [ "main" ]
-  
+  workflow_dispatch:
 
 jobs:
   say-hello:
     runs-on: ubuntu-latest
-
+    
     steps:
-    - name: Run a one-line script
-    run: echo "hello , world"
-
-# bir qancha test uchun komentariya
-# bir qancha test uchun komentariya
-# bir qancha test uchun komentariya
-# bir qancha test uchun komentariya
-# bir qancha test uchun komentariya
-# bir qancha test uchun komentariya
-# bir qancha test uchun komentariya
-# bir qancha test uchun komentariya
-# bir qancha test uchun komentariya
+      - name: Run a one-line script
+        run: echo "Hello, World!"
