@@ -2,8 +2,8 @@ name : CI Pipline
 # trigger  the workflow on every push to the main branch , or manual
 on:
   push:
-      branches: [ "main" ]
-  workflow_dispatch:
+    branches: [ "main" ]
+  
 
 jobs:
   say-hello:
