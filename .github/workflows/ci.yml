@@ -82,7 +82,7 @@ jobs:
   # so no cmd-specific variable syntax is needed.
   deploy:
     name: Deploy to Local PC
-    runs-on: self-hosted
+    runs-on: [self-hosted, windows]
     needs: docker
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
     environment: local-dev
